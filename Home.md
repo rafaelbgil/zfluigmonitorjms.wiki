@@ -41,7 +41,7 @@ Para que os dados sejam obtidos e extraídos corretamente é necessário que o s
 <code># visudo</code> Este comando abrirá corretamente o /etc/sudoers para edição.
 Adicione a linha abaixo ao final do arquivo.<br />
 <code>zabbix ALL = (root) NOPASSWD: /usr/local/zabbix/bin/zfluigmonitorjms.sh</code> 
-</b>Atenção</b> alterar o usuário caso o jboss rode com um usuário diferente do root.</li>
+<b>Atenção</b> alterar o usuário caso o jboss rode com um usuário diferente do root.</li>
 <li>Reinicie o agent do Zabbix no Servidor Cliente</li>
 <li>Inclua o template <b>zfluigmonitorjms</b> no servidor monitorado via interface de administração Zabbix</li>
 </ol>
