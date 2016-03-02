@@ -39,9 +39,9 @@ Para que os dados sejam obtidos e extraídos corretamente é necessário que o s
 <li>Edite o arquivo de configuração do agent do zabbix (zabbix_agentd.conf) adicionando a linha:<br/><code>UserParameter=zfluigmonitorjms[*],/usr/local/zabbix/bin/zfluigmonitorjms.sh \$1</code></li>
 <li>Edite o arquivo /etc/sudoers para que o usuário que executa o zabbix-agent (padrão usuário zabbix) execute o jboss-cli.sh com o usuário que roda o jboss do Fluig.</li>
 <code># visudo</code> Este comando abrirá corretamente o /etc/sudoers para edição.
-Adicione a linha abaixo ao final do arquivo.
+Adicione a linha abaixo ao final do arquivo.<br />
 <code>zabbix ALL = (root) NOPASSWD: /usr/local/zabbix/bin/zfluigmonitorjms.sh</code> 
-</b>Atenção</b> realizar alteração necessária caso seu jboss rode com um usuário diferente do root.</li>
+</b>Atenção</b> alterar o usuário caso o jboss rode com um usuário diferente do root.</li>
 <li>Reinicie o agent do Zabbix no Servidor Cliente</li>
 <li>Inclua o template <b>Fluig Monitor</b> no servidor monitorado via interface de administração Zabbix</li>
 </ol>
