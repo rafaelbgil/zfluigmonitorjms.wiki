@@ -43,6 +43,6 @@ Adicione a linha abaixo ao final do arquivo.<br />
 <code>zabbix ALL = (root) NOPASSWD: /usr/local/zabbix/bin/zfluigmonitorjms.sh</code> 
 </b>Atenção</b> alterar o usuário caso o jboss rode com um usuário diferente do root.</li>
 <li>Reinicie o agent do Zabbix no Servidor Cliente</li>
-<li>Inclua o template <b>Fluig Monitor</b> no servidor monitorado via interface de administração Zabbix</li>
+<li>Inclua o template <b>zfluigmonitorjms</b> no servidor monitorado via interface de administração Zabbix</li>
 </ol>
 
