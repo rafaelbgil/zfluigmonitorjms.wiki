@@ -15,7 +15,7 @@ Para que os dados sejam obtidos e extraídos corretamente é necessário que o s
 <ol>
 <li>Crie um diretório para abrigar o script <a href="https://github.com/rafaelbgil/zfluigmonitorjms/blob/master/zfluigmonitorjms.sh">zfluigmonitorjms.sh</a> <br\> <code># mkdir -p /usr/local/zabbix/bin/</code></li>
 <li>Copie o script para o diretório <br\> <code># cp zfluigmonitorjms.sh /usr/local/zabbix/bin/</code></li>
-<li>Edite o script zfluigmonitorjms.sh alterando as variáveis <b>"SERVIDOR_MONITORADO"</b> para que o mesmo aponte para o seu servidor de forma adequada. <br/> Caso o Fluig esteja configurado para a conexão ser listada em todas as interfaces então o endereço padrão do script (127.0.0.1) deve funcionar normalmente.</li>
+<li>Edite o script zfluigmonitorjms.sh alterando as variáveis <b>"JBOSS_CLI"</b> para que o mesmo aponte para o seu servidor de forma adequada. <br/> Caso o Fluig esteja configurado para a conexão ser listada em todas as interfaces então o endereço padrão do script (127.0.0.1) deve funcionar normalmente.</li>
 <li>Atribua as permissões corretas para o script e o diretório: <br/><code># chmod -R 750 /usr/local/zabbix/bin </code></li>
 <li>Edite o arquivo de configuração do agent do zabbix (zabbix_agentd.conf) adicionando a linha:<br/><code>UserParameter=zfluigmonitor[*],/usr/local/zabbix/bin/zfluigmonitor \$1</code></li>
 <li>Reinicie o agent do Zabbix no Servidor Cliente</li>
