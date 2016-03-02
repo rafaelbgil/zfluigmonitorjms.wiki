@@ -47,5 +47,5 @@ Adicione a linha abaixo ao final do arquivo.<br />
 </ol>
 
 Abaixo a Screen do gráfico.
-
-![Filas JMS Fluig Totvs](http://segurancadeti.com.br/wp-content/uploads/2016/03/filas-jms.png)
+<a href="http://segurancadeti.com.br/wp-content/uploads/2016/03/filas-jms.png">
+![Filas JMS Fluig Totvs](http://segurancadeti.com.br/wp-content/uploads/2016/03/filas-jms.png)</a>
